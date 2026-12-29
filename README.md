@@ -6,9 +6,13 @@
 
 Built with an SO-101, one webcam and a Raspberry Pi 4 on [Cyberwave](https://cyberwave.com), for the Cyberwave Builders Program, Cohort 3.
 
-**[Results](#results)** · **[How it works, with the math](docs/how-it-works.md)** · **[Run it without a robot](#run-the-simulation)** · **[Run it on a real SO-101](#run-it-on-a-real-so-101)** · **[Raw data](results)**
+**[Film](https://youtu.be/b47OO76x18E)** · **[Results](#results)** · **[How it works, with the math](docs/how-it-works.md)** · **[Run it without a robot](#run-the-simulation)** · **[Run it on a real SO-101](#run-it-on-a-real-so-101)** · **[Raw data](results)**
 
-![Stubborn takes out a plug on the real board, 2 to 3 times faster than real life](docs/stubborn.gif)
+[![Watch the film on YouTube](docs/video.jpg)](https://youtu.be/b47OO76x18E)
+
+**[Watch the film](https://youtu.be/b47OO76x18E)** (2 minutes 41 seconds)
+
+![Stubborn takes out a plug on the real board, about 3 times faster than real life](docs/stubborn.gif)
 
 *The real robot, about 3 times faster than real life.*
 
