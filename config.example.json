@@ -1,0 +1,20 @@
+{
+  "twin_id": "PASTE_YOUR_SO101_TWIN_ID",
+  "workflow_id": "",
+  "follower_port": "/dev/serial/by-id/PASTE_YOUR_FOLLOWER",
+  "camera": "/dev/v4l/by-id/PASTE_YOUR_CAMERA-video-index0",
+  "holes": 10,
+  "pairs": [[7, 8], [9, 10]],
+  "grips": [
+    {"name": "as taught", "higher": 0.0, "twist": 0.0},
+    {"name": "a bit higher", "higher": 0.15, "twist": 0.0},
+    {"name": "twist it loose first", "higher": 0.0, "twist": 0.15}
+  ],
+  "gripper_joint": "_6",
+  "twist_joint": "_5",
+  "squeeze": 0.15,
+  "speed": 1.0,
+  "grip_seconds": 0.5,
+  "settle_seconds": 0.3,
+  "give_up_after": 3
+}

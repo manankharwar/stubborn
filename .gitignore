@@ -1,0 +1,11 @@
+.env
+config.json
+poses.json
+crop.json
+holes.json
+memory.json
+tries.jsonl
+*.png
+__pycache__/
+.pytest_cache/
+film/
